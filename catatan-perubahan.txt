@@ -1,0 +1,26 @@
+
+LAB SHEET PERTEMUAN 4
+STATIC, KONSTANTA, DAN FITUR PHP 8
+
+Perubahan dari pertemuan 2:
+
+1. Menggunakan declare(strict_types=1).
+2. Menggunakan constructor promotion.
+3. Menambahkan properti readonly pada NIM.
+4. Menambahkan static counter untuk menghitung objek.
+5. Menambahkan konstanta BATAS_SKS = 24.
+6. Membuat enum Semester.
+7. Membuat enum Predikat dengan method label().
+
+Perbandingan jumlah baris:
+
+Sebelum refactor : ... baris
+Sesudah refactor : ... baris
+
+Kesimpulan:
+
+Penggunaan fitur PHP 8 membuat kode lebih ringkas,
+rapi, dan mudah dipahami. Constructor promotion
+mengurangi penulisan kode, sedangkan static, const,
+readonly, dan enum membantu membuat program
+lebih terstruktur.
